@@ -229,7 +229,7 @@ export async function generateSlidesWithOpenAI(briefing, apiKey) {
 ```
 
 Nothing persists between sessions — closing the tab loses the content (see
-"Limitations of the static version" in `README.md`).
+"Limitations of the static version" in `../README.md`).
 
 ### Scenario 1: Generate a New Presentation 🔮 Future
 
@@ -385,7 +385,7 @@ export default function EditorPageWrapper() {
 ### Static hosting ✅ Implemented (works today, no code changes needed)
 
 The app has no server, database, or secret environment variable — it's
-static HTML/CSS/JS. Any of these works out of the box (see `README.md`):
+static HTML/CSS/JS. Any of these works out of the box (see `../README.md`):
 
 ```bash
 # Vercel

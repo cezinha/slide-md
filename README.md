@@ -65,4 +65,11 @@ database, or secret environment variable — it's just static HTML/CSS/JS.
 
 ## How to extend: adding a new component
 
-See `CONTRIBUTING.md`.
+See `docs/CONTRIBUTING.md`.
+
+## More documentation
+
+- `docs/ARCHITECTURE.md` — full architecture, what's implemented vs. planned
+- `docs/VISUAL_ARCHITECTURE.md` — diagrams of the SlideMD parse → render flow
+- `docs/BACKLOG.md` — what's shipped and what's next
+- `docs/POWERPOINT_THEME_GUIDE.md` / `docs/PRACTICAL_INTEGRATION_GUIDE.md` — building a custom brand theme
